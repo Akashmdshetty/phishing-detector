@@ -1,2 +1,16 @@
-streamlit.log
-streamlit.log
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Python venv
+.venv/
+
+# Cache folders
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
